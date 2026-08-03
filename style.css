@@ -450,6 +450,68 @@ footer > div {
     display: flex;
 }
 
+@media (max-width: 480px) {
+    #dark-icon {
+        height: 1rem;
+        width: auto;
+    }
+
+    #light-icon {
+        height: 1rem;
+        width: auto;
+    }
+
+    .logotype {
+        font-size: 1rem;
+    }
+
+    header a {
+        font-size: 1rem;
+    }
+
+    .moreMain svg {
+        width: auto;
+        height: 1rem;
+    }
+
+    #products div img {
+        width: 10rem;
+        height: auto;
+    }
+
+    #products div {
+        font-size: 1.5rem;
+    }
+
+    #moreCatalog {
+        font-size: 1.5rem;
+    }
+
+    .buttonLinks {
+        font-size: 1.5rem;
+    }
+
+    .buttonLinks svg {
+        height: 2.5rem;
+        width: auto;
+    }
+
+    .firstAlarm p {
+        font-size: 2rem;
+    }
+
+    #other p {
+        font-size: 1rem;
+    }
+
+    .footerLinks {
+        font-size: 1.1rem;
+    }
+
+
+    
+
+}
 
 @media (max-width: 768px) {
 
